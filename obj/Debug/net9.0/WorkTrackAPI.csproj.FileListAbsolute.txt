@@ -142,3 +142,4 @@ C:\Users\user\Downloads\WorkTrackAPI\obj\Debug\net9.0\WorkTrackAPI.pdb
 C:\Users\user\Downloads\WorkTrackAPI\obj\Debug\net9.0\WorkTrackAPI.genruntimeconfig.cache
 C:\Users\user\Downloads\WorkTrackAPI\obj\Debug\net9.0\ref\WorkTrackAPI.dll
 C:\Users\user\Downloads\WorkTrackAPI\bin\Debug\net9.0\appsettings.json
+C:\Users\user\Downloads\WorkTrackAPI\obj\Debug\net9.0\WorkTrackAPI.sourcelink.json
